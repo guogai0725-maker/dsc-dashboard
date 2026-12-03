@@ -1,6 +1,6 @@
 {
-  "name": "DSC 媒体投放看板 Y2026",
-  "short_name": "DSC看板",
+  "name": "数据管理大师 Y2026",
+  "short_name": "数据管理大师",
   "description": "DSC 单品全年数据 · 日期/媒体/素材/人群多维查询看板",
   "start_url": "./index.html",
   "scope": "./",
